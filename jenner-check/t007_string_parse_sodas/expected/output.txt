@@ -1,0 +1,9 @@
+                                             Sodas string-parsing pipeline
+                                    Adapted from FinalYangY.sas sodas1/sodas2 steps
+
+
+Number  Flavor   size  container  unit
+     1  Orange  12 OZ  CAN        12
+     2  Berry   20 OZ  BOTTLE     6
+     3  Grape   12 OZ  CAN        24
+

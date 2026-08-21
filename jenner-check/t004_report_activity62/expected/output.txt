@@ -1,0 +1,17 @@
+                                                      Activity 6.2
+                                Quarterly Sales Summaries for 12 oz Single-Unit Products
+                                                     Maryland Only
+
+                  Type      ProductName                                         Quarter
+                  Regular   Zip-Orange                                          I          120
+                                                                                II         200
+                                                                                III        180
+                                                                                IV         220
+                  Diet      Zip-Orange                                          I           90
+                                                                                II         100
+                                                                                III         95
+                                                                                IV         110
+                            Zip-Orange                                                    1115        
+                  Regular   Zip-Berry                                           I          150
+                                                                                II         175
+                            Zip-Berry                                                      325

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_means_activity21",
+  "source_file": "SASproject/FinalYangY.sas",
+  "source_blob_sha": "b6d02dfa64349cbc54800f4ef9413c08ba8b7397",
+  "source_commit": "66ca38afea977f420afc1fda106a1f79f3b1e555",
+  "notes": "PROC MEANS with CLASS/WHERE/LABEL statements over mock finalmerge-shaped sales data, adapted from Activity 2.1 (12oz Cola summary). Original used an ATTRIB statement for labels inside PROC MEANS, which Jenner rejects (filed as a bug, see set/ test) -- this bundle uses the equivalent LABEL statement so it ships as a passing bundle."
+}

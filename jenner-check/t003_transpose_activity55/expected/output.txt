@@ -1,0 +1,12 @@
+                                                      Activity 5.5
+                                        North and South Carolina Sales in August
+
+
+     date     type      StateName         _NAME_  NorthCarolina  SouthCarolina
+05AUG2016  Diet     NorthCarolina  UnitsSold_Sum            700              .
+05AUG2016  Diet     SouthCarolina  UnitsSold_Sum              .            600
+05AUG2016  Regular  NorthCarolina  UnitsSold_Sum           1200              .
+05AUG2016  Regular  SouthCarolina  UnitsSold_Sum              .            900
+12AUG2016  Regular  NorthCarolina  UnitsSold_Sum           1300              .
+12AUG2016  Regular  SouthCarolina  UnitsSold_Sum              .            950
+

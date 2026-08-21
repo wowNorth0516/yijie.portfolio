@@ -1,0 +1,10 @@
+                                                   Optional Activity
+                                         Product Information and Categorization
+
+
+productName     type  ProductCategory  ProductSubcategory  Flavor  size  Container
+MegaBoost    Regular  Energy           Energy              Citrus  8oz   Bottle
+Zip-Berry    Regular  SodaCola         Cola                Berry   12oz  Can
+Zip-Grape    Diet     SodaCola         Cola                Grape   12oz  Can
+Zip-Orange   Regular  SodaCola         Cola                Orange  12oz  Can
+

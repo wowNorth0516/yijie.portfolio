@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-21T06:00:13.014663+00:00",
+  "_captured_run_id": "r_70d14d5836084b12960b97ce320054a2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA finalmerge",
+    "NOTE: Processing inline DATALINES (8 lines)",
+    "NOTE: Read 8 rows from DATALINES.",
+    "NOTE: Wrote finalmerge (8 rows, 6 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

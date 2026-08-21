@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_transpose_activity55",
+  "source_file": "SASproject/FinalYangY.sas",
+  "source_blob_sha": "b6d02dfa64349cbc54800f4ef9413c08ba8b7397",
+  "source_commit": "66ca38afea977f420afc1fda106a1f79f3b1e555",
+  "notes": "PROC MEANS (ODS OUTPUT) + PROC SORT + PROC TRANSPOSE pipeline, adapted from Activity 5.5 (NC/SC August sales by date/type). Mock data shaped like finalmerge."
+}
