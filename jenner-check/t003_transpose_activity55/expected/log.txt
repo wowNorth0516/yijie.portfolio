@@ -1,0 +1,27 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA finalmerge
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote finalmerge (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS OUTPUT: SUMMARY -> summary55
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=summary55
+
+NOTE: Read 6 rows from summary55.
+NOTE: Wrote sort55 (6 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=sort55
+
+NOTE: Created 6 rows.
+NOTE: Output written to /tmp/work/r_d8a1b46f9b334f2f921e13fd2173226f/work/582b2b3c-a2d5-4dd5-b837-6178ade61abb/activity55.avro.
+NOTE: Option TITLE changed to Activity 5.5.
+NOTE: Option TITLE2 changed to North and South Carolina Sales in August.
+NOTE: PROC PRINT data=activity55
+
+NOTE: PROC PRINT completed: 6 observations printed, 6 variables

@@ -1,0 +1,20 @@
+                                                      Activity 2.1
+                                                 Summary of Units Sold
+                                                12oz Size Diet Products
+
+                                                  The MEANS Procedure
+
+                                        Analysis Variable : UnitsSold Units Sold
+
+        StateFIPS  ProductName  Container Size  Container per Units            Sum        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------------
+        13         Zip-Berry    12oz            1                     3100.0000000   3100.0000000   3100.0000000
+        13         Zip-Orange   12oz            1                     4200.0000000   4200.0000000   4200.0000000
+        37         Zip-Grape    12oz            1                     2750.0000000   2750.0000000   2750.0000000
+        37         Zip-Orange   12oz            1                     5100.0000000   5100.0000000   5100.0000000
+        45         Zip-Berry    12oz            1                     3900.0000000   3900.0000000   3900.0000000
+        45         Zip-Grape    12oz            1                     2200.0000000   2200.0000000   2200.0000000
+        --------------------------------------------------------------------------------------------------------
+
+
+Minimum and maximum Sales are within any county for any week

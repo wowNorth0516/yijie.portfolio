@@ -1,0 +1,19 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA finalmerge
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote finalmerge (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=finalmerge
+
+NOTE: Read 8 rows from finalmerge.
+NOTE: Wrote sort23 (6 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Activity 2.3.
+NOTE: Option TITLE2 changed to Cross Tabulation of Single Unit Product Sales in Various States.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

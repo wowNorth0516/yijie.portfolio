@@ -1,0 +1,9 @@
+                                          OtherNorth-style date reconstruction
+                                     Adapted from FinalYangY.sas raw infile parsing
+
+
+StateFIPS  CountyFIPS           Code  UnitsSold       Date
+       11          31  NonSodaLemon         120  15JAN2016
+       24          33  NutriWaterGrp         85  20FEB2016
+       51          59  NonSodaOrange        210  05MAR2016
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_string_parse_sodas",
+  "source_file": "SASproject/FinalYangY.sas",
+  "source_blob_sha": "b6d02dfa64349cbc54800f4ef9413c08ba8b7397",
+  "source_commit": "66ca38afea977f420afc1fda106a1f79f3b1e555",
+  "notes": "ATTRIB (DATA step) + SCAN/COMPRESS/CATX string-parsing pipeline, adapted from the sodas1/sodas2 steps that decode packaged product-size strings. Inline datalines replace the original Sodas.csv infile."
+}

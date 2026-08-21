@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_report_activity62",
+  "source_file": "SASproject/FinalYangY.sas",
+  "source_blob_sha": "b6d02dfa64349cbc54800f4ef9413c08ba8b7397",
+  "source_commit": "66ca38afea977f420afc1fda106a1f79f3b1e555",
+  "notes": "PROC REPORT with computed column and BREAK/SUMMARIZE, adapted from Activity 6.2 (quarterly sales summary report). Mock data shaped like the activity62 dataset."
+}
